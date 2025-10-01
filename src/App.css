@@ -121,7 +121,7 @@
 }
 
 .my-scroll::-webkit-scrollbar {
-  width: 8px; /* عرض الاسكرول */
+  width: 5px; /* عرض الاسكرول */
 }
 
 
